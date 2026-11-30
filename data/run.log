@@ -1,0 +1,11 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at call (/home/user/testtest/crawler/spin.js:20:23)
+    at /home/user/testtest/crawler/spin.js:30:19 {
+  log: []
+}
+
+Node.js v22.23.5
